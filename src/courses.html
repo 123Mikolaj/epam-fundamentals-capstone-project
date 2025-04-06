@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Courses</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="../dist/css/main.css">
+    <script defer src="js/courses.js"></script>
+</head>
+
+<body>
+<header class="header">
+    <nav class="header__nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item"><a href="index.html"><img class="header__nav-logo" src="assets/logo.svg" alt=""></a></li>
+            <li class="header__nav-item header__profile">
+                <a href="contact.html" class="header__profile-trigger">
+                    <img class="header__nav-logo" src="assets/user.svg" alt="user-profile">
+                    <i class="fa-solid fa-chevron-down header__profile-arrow"></i>
+                </a>
+                <ul class="header__profile-menu">
+                    <li><a href="#">My Learning</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">Logout</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <div class="section__header">
+        <h1 class="section__title">Online Courses</h1>
+    </div>
+    <div class="header__searchbar">
+        <div class="search-container">
+            <input type="text" id="search" class="header__search-input" placeholder="Search for courses..." aria-label="Search for courses" />
+            <i class="fa-solid fa-magnifying-glass search-icon-inside"></i>
+        </div>
+        <div class="header__filter">
+            <button class="header__filter-button" aria-haspopup="true" aria-expanded="false">
+                <i class="fa-solid fa-filter header__filter-icon" aria-hidden="true"></i>
+                <span class="sr-only">Filter options</span>
+            </button>
+            <div class="header__filter-dropdown">
+                <!-- Difficulty Filter -->
+                <label for="difficulty">Poziom trudności</label>
+                <div class="filter-options">
+                    <div class="filter-option">
+                        <label for="beginner">Beginner</label>
+                        <input type="checkbox" id="beginner" name="difficulty" value="Beginner">
+                    </div>
+                    <div class="filter-option">
+                        <label for="intermediate">Intermediate</label>
+                        <input type="checkbox" id="intermediate" name="difficulty" value="Intermediate">
+                    </div>
+                    <div class="filter-option">
+                        <label for="advanced">Advanced</label>
+                        <input type="checkbox" id="advanced" name="difficulty" value="Advanced">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header__sort">
+            <button class="header__sort-button" aria-haspopup="true" aria-expanded="false">
+                <i class="fa-solid fa-sort header__sort-icon" aria-hidden="true"></i>
+                <span class="sr-only">Sort options</span>
+            </button>
+            <ul class="header__sort-dropdown">
+                <li data-sort="name">Sort by Name</li>
+                <li data-sort="rating">Sort by Rating</li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+
+<main class="main">
+    <section class="main__section">
+        <div class="section__content" id="course-list">
+            <div id="courses"></div>
+            <div id="pagination" class="pagination"></div>
+        </div>
+    </section>
+</main>
+
+
+<footer class="footer">
+    <nav class="footer__nav">
+        <ul class="footer__nav-list">
+            <li class="header__nav-item"><a href="index.html">Home</a></li>
+            <li class="header__nav-item"><a href="contact.html">Contact</a></li>
+            <li class="header__nav-item"><a href="courses.html">Courses</a></li>
+        </ul>
+    </nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details</title>
+    <link rel="stylesheet" href="../dist/css/index.css">
+    <script defer src="js/course.js"></script>
+
+    <style>
+        .main {
+            text-align: center;
+            padding: 20px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <nav class="header__nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item"><a href="index.html"><img class="header__nav-logo" src="assets/logo.svg" alt="logo"></a></li>
+            <li class="header__nav-item header__right">
+                <a href="courses.html" class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+            </li>
+            <li class="header__nav-item header__profile">
+                <a href="contact.html" class="header__profile-trigger">
+                    <img class="header__nav-logo" src="assets/user.svg" alt="user-profile">
+                    <i class="fa-solid fa-chevron-down header__profile-arrow"></i>
+                </a>
+                <ul class="header__profile-menu">
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">Logout</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main class="main">
+    <h1 class="main__title">Course Details</h1>
+    <section class="main__section">
+        <div id="course-details" class="course__details"></div>
+    </section>
+</main>
+
+<footer class="footer">
+    <nav class="footer__nav">
+        <ul class="footer__nav-list">
+            <li class="header__nav-item"><a href="index.html">Home</a></li>
+            <li class="header__nav-item"><a href="contact.html">Contact</a></li>
+            <li class="header__nav-item"><a href="courses.html">Courses</a></li>
+        </ul>
+    </nav>
+</footer>
+
+</body>
+</html>

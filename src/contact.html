@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="../dist/css/index.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script defer src="js/index.js"></script>
+    <style>
+        .contact__info {
+            padding: 2rem;
+            font-size: 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .contact__info p {
+            margin-bottom: 0.5rem;
+        }
+        #map {
+            height: 400px;
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+<header class="header">
+    <nav class="header__nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item">
+                <a href="index.html"><img class="header__nav-logo" src="assets/logo.svg" alt="logo" /></a>
+            </li>
+            <li class="header__nav-item header__right">
+                <a href="courses.html" class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+            </li>
+            <li class="header__nav-item header__profile">
+                <a href="contact.html" class="header__profile-trigger">
+                    <img class="header__nav-logo" src="assets/user.svg" alt="user-profile" />
+                    <i class="fa-solid fa-chevron-down header__profile-arrow"></i>
+                </a>
+                <ul class="header__profile-menu">
+                    <li><a href="#">My Learning</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">Logout</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main class="main">
+    <h1 class="main__title" style="text-align: center;">Contact Us</h1>
+
+    <section class="contact__info">
+        <p><strong>Address:</strong> os. Tysiąclecia 36/23, 31-610 Kraków</p>
+        <p><strong>Phone:</strong> +48 796 464 601</p>
+        <p><strong>Email:</strong> mikolaj.solecki.123@gmail.com</p>
+        <div id="map"></div>
+    </section>
+</main>
+
+<footer class="footer">
+    <nav class="footer__nav">
+        <ul class="footer__nav-list">
+            <li class="header__nav-item"><a href="index.html">Home</a></li>
+            <li class="header__nav-item"><a href="contact.html">Contact</a></li>
+            <li class="header__nav-item"><a href="courses.html">Courses</a></li>
+        </ul>
+    </nav>
+</footer>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script>
+    const map = L.map('map').setView([50.0805, 20.0126], 15);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '© OpenStreetMap'
+    }).addTo(map);
+
+    L.marker([50.0805, 20.0126]).addTo(map)
+        .bindPopup('<b>My Location</b><br>os. Tysiąclecia 36/23, Kraków')
+        .openPopup();
+</script>
+</body>
+</html>
