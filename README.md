@@ -15,4 +15,7 @@ Clone with SSH:
 ### To compile SCSS files into CSS, run:
 `npm run compile`
 
-This will generate a compiled CSS file in `dist/css/styles.css`. Ensure you run this command after making changes to SCSS files.  
+This will generate a compiled CSS files in `src/css/...`.  
+
+## To start the app
+`npm start`
